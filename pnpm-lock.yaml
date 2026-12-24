@@ -15,8 +15,8 @@ dependencies:
     specifier: ^1.8.2
     version: 1.8.2
   discord-api-types:
-    specifier: 0.38.64
-    version: 0.38.64
+    specifier: 0.38.65
+    version: 0.38.65
   discord-verify:
     specifier: 1.2.0
     version: 1.2.0
@@ -24,7 +24,7 @@ dependencies:
     specifier: 5.0.24
     version: 5.0.24
   postal-mime:
-    specifier: ^4.3.0
+    specifier: ^4.0.0
     version: 4.3.0
   talk-like-a:
     specifier: ^2.0.0
@@ -831,8 +831,8 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /discord-api-types@0.38.64:
-    resolution: {integrity: sha512-86cY141WU4rnn8sa0wBrfth/p3k5fIxUSu4qAMD1R0gzDWlBfDGEhxT/mk7x4HXQ0SLSp8qpuYebbP6rUgydGg==}
+  /discord-api-types@0.38.65:
+    resolution: {integrity: sha512-v6R2dR7/PW0+lItDQJcgQA/40pxPXJ/ofLiqjEEYBK8SsrMxQA5Fis26G8H/2iDgpCzYYwJk1QOp45U2VM2ZYQ==}
     dev: false
 
   /discord-verify@1.2.0:
